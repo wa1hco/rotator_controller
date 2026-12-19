@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d")
 	(paper "A3")
 	(lib_symbols)
@@ -876,11 +876,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e")
 		(property "Sheetname" "rotor_drive"
 			(at 86.36 164.48 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -890,6 +892,8 @@
 		)
 		(property "Sheetfile" "rotor_drive.kicad_sch"
 			(at 86.36 53.96 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1057,6 +1061,13 @@
 				(justify right)
 			)
 		)
+		(instances
+			(project "controller-f407"
+				(path "/a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+					(page "2")
+				)
+			)
+		)
 	)
 	(sheet
 		(at 248.92 12.7)
@@ -1070,11 +1081,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "c3d4e5f6-a7b8-4c9d-8e1f-2a3b4c5d6e7f")
 		(property "Sheetname" "drive_mcu"
 			(at 248.92 109.88 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1084,6 +1097,8 @@
 		)
 		(property "Sheetfile" "drive_mcu.kicad_sch"
 			(at 248.92 10.5 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1251,6 +1266,13 @@
 				(justify right)
 			)
 		)
+		(instances
+			(project "controller-f407"
+				(path "/a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+					(page "3")
+				)
+			)
+		)
 	)
 	(sheet
 		(at 248.92 124.46)
@@ -1264,11 +1286,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "d4e5f6a7-b8c9-4d0e-9f1a-3b4c5d6e7f80")
 		(property "Sheetname" "analog_input"
 			(at 248.92 201.32 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1278,6 +1302,8 @@
 		)
 		(property "Sheetfile" "analog_input.kicad_sch"
 			(at 248.92 122.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1403,6 +1429,13 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(instances
+			(project "controller-f407"
+				(path "/a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+					(page "4")
+				)
 			)
 		)
 	)
